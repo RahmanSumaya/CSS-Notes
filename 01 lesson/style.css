@@ -1,0 +1,42 @@
+* {
+    font-family: monospace;
+   /* border: 1px solid red;*/
+    /*eta univerdal selector, eta shob line gula ke highlight korbe*/
+}
+/*eta holo shobar jonno default amne class banai vitore change korte parbo amra*/
+/*always remember je css eta top down approach e jai same name diye new kisu define korle last er tai cont hobe*/
+
+body {
+    font-size:10px;
+    border: 3px solid black;
+}
+
+p{
+    color: blue;
+}
+p span{
+    text-transform: uppercase;
+    background-color: gold;
+}
+/* etao korte pari abar class name banai o kaam sharte pari amra jemon highlight naam er ekta banai*/
+
+.highlight{
+    
+    text-transform:italic;
+    background-color: red;
+}
+.gray{
+    color: red;
+}
+/* eta hoitese class jeta paragraph e use kore */
+
+#second {
+    font-style:oblique;
+}
+/*eida id use kore amra chaile id diyeo korte pari kaam gula*/
+
+h1, h2 {
+    font-size: 30px;
+    color:rgb(197, 72, 97);
+}
+/*eikahne chaile dui ta tags er jonno same formattinf amra dite pari, eta ke  group selector o bole*/
