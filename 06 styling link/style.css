@@ -1,0 +1,16 @@
+a{
+    text-decoration:none;
+    cursor:pointer;
+    /*eikhane coursor er value change korle ek ek rokom ashbe*/
+    color: blue;
+}
+a:visited{
+    color:brown;
+}
+/* eigula super class , superclass e serial matter kore*/
+a:hover, a:focus {
+    color: dodgerblue;
+    opacity: 0.9;
+    background: yellow;
+}
+

@@ -1,0 +1,26 @@
+body {
+    padding: 5% 10%;
+    font-size: 1rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+ol{
+    list-style-type:lower-roman;
+    padding:0;
+}
+ul {
+    text-align: center;
+    line-height: 1.6;
+    list-style-position:inside;
+    /*list-style-image: url(../style_lists/checkmark.png);
+    amra chaile image add korte parbo*/
+}
+ul li:nth-child(odd){
+    color:red;
+}
+ul ::marker{
+    color:red;
+    font-family: fantasy;
+    font-size: 1rem;
+    content:"only 10$ >> "
+}
+
